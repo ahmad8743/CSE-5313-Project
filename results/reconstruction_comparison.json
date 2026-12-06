@@ -1,0 +1,12 @@
+{
+  "reconstructed_source": true,
+  "numpy_version": "2.3.5",
+  "rank_totals": {
+    "baseline": 167,
+    "rank_greedy": 166
+  },
+  "rank_matches_previous_counts": true,
+  "strongest_pilot_matches_previous_counts": true,
+  "replication_matches_previous_counts": true,
+  "note": "Mismatch must be investigated, not tuned away. Timing equality is not expected. These are reconstructed experiments, not recovered originals. Outer decoding is the exhaustive zero-residual-error surrogate."
+}

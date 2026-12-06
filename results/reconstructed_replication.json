@@ -1,0 +1,38 @@
+{
+  "q": 16,
+  "K": 2,
+  "objects": 3,
+  "sigma": 1.0,
+  "threshold": 0.025,
+  "seed": 935313,
+  "trials": 3000,
+  "baseline_successes": 2494,
+  "modified_successes": 2651,
+  "paired_wins": 221,
+  "paired_losses": 64,
+  "baseline": {
+    "success": 0.8313333333333334,
+    "retained": 7.814666666666667,
+    "incorrect_retained": 0.19,
+    "correct_erased": 0.0,
+    "false_positives": 0.03133333333333333,
+    "false_negatives": 0.17366666666666666,
+    "candidate_count": 2.857666666666667,
+    "overfull_candidate_set": 0.004666666666666667
+  },
+  "confidence_erasure": {
+    "success": 0.8836666666666667,
+    "retained": 6.312333333333333,
+    "incorrect_retained": 0.09466666666666666,
+    "correct_erased": 1.407,
+    "false_positives": 0.341,
+    "false_negatives": 0.08633333333333333,
+    "candidate_count": 3.2546666666666666,
+    "overfull_candidate_set": 0.03233333333333333
+  },
+  "success_difference": 0.052333333333333336,
+  "approximate_paired_difference_95pct_interval": [
+    0.0414621344688468,
+    0.06320453219781987
+  ]
+}
